@@ -1,64 +1,72 @@
-![Uploading e3547d2b-53cb-4ee6-8101-ab058382b879.png…]()
-# 🐺 HACK-CAMERA | BLACKWOLF
+<!-- 🐺 BLACKWOLF HACK-CAMERA README -->
 
-\<h1 align="center">HACK-CAMERA\</h1>
+<p align="center">
+  <img src="blackwolf-banner.png"
+       alt="BLACKWOLF HACK-CAMERA Banner"
+       width="100%">
+</p>
 
-\<h3 align="center">Camera Security & Awareness Tool\</h3>
+<h1 align="center">🐺 HACK-CAMERA</h1>
 
-\<p align="center">   \<b>Developed & Customized by BLACKWOLF\</b> \</p>
+<h3 align="center">Camera Security & Awareness Tool</h3>
 
-\<p align="center">   🔴 Cybersecurity • Web Security • Privacy Awareness \</p>
+<p align="center">
+  <b>Developed & Customized by BLACKWOLF</b>
+</p>
+
+<p align="center">
+  🔴 Cybersecurity • Web Security • Privacy Awareness
+</p>
 
 ---
 
-## 📌 Project Description
+## 📌 ABOUT THE PROJECT
 
-**HACK-CAMERA** is a cybersecurity educational project designed to demonstrate browser camera permissions, camera-phishing techniques, and web security risks.
+**HACK-CAMERA – BLACKWOLF Edition** is a cybersecurity educational project designed to demonstrate browser camera permissions, web-based phishing techniques, and online privacy risks.
 
-This project helps students and cybersecurity enthusiasts understand how malicious websites can misuse browser permissions and why online privacy protection is important.
+This project helps cybersecurity learners understand how browser permissions work and how malicious websites can misuse user trust.
 
-**Primary Objective:**
+### 🎯 Project Objectives
 
 - Understand browser camera permissions.
-- Learn about web-based phishing risks.
+- Learn about web security risks.
+- Study phishing awareness.
 - Understand IP and browser information privacy.
-- Study website security mechanisms.
-- Improve cybersecurity awareness.
+- Improve online security awareness.
+- Learn responsible cybersecurity practices.
 
-> ⚠️ This project is intended strictly for educational purposes and authorized security research.
+> ⚠️ Educational purposes and authorized security testing only.
 
 ---
 
-## ⭐ Features
+## ⭐ FEATURES
 
-- Three Website Templates
+- Multiple Website Templates
 - Browser Permission Awareness
 - IP Information Demonstration
 - Device and Browser Information Awareness
-- Cloudflare and ngrok tunneling concepts
+- Cloudflare and ngrok Integration Concepts
 - Custom Directory Support
 - Error Diagnosis
 - Command-Line Argument Support
 
-*Some features may involve sensitive information collection and are not intended for unauthorized use.*
+---
+
+## 💻 SUPPORTED OPERATING SYSTEMS
+
+| Operating System | Platform |
+|---|---|
+| Kali Linux | Linux |
+| Termux | Android |
+| Ubuntu | Linux |
+| Debian | Linux |
+| macOS | Desktop |
+| Parrot Security OS | Linux |
+| Garuda Linux | Linux |
 
 ---
 
-## 💻 Supported Operating Systems
-
-| Operating System   | Support            |
-| ------------------ | ------------------ |
-| Kali Linux         | Supported platform |
-| Termux             | Supported platform |
-| Ubuntu             | Supported platform |
-| Debian             | Supported platform |
-| macOS              | Listed platform    |
-| Parrot Security OS | Listed platform    |
-| Garuda Linux       | Listed platform    |
-
----
-
-## 🛠️ Programming Languages
+## 🛠️ PROGRAMMING LANGUAGES
 
 - Bash Script
 - HTML5
@@ -68,15 +76,14 @@ This project helps students and cybersecurity enthusiasts understand how malicio
 
 ---
 
-## 📦 Installation Requirements
+## 📦 INSTALLATION REQUIREMENTS
 
-### System Requirements
+### Hardware Requirements
 
-- Linux-based operating system
 - Minimum 4 GB RAM
-- Internet connection for package installation
-- Modern web browser
-- Terminal access
+- Internet Connection
+- Linux-compatible system
+- Modern Web Browser
 
 ### Required Packages
 
@@ -87,17 +94,11 @@ This project helps students and cybersecurity enthusiasts understand how malicio
 - Unzip
 - Bash
 
-### Kali Linux – Dependency Installation
+### Kali Linux – Dependencies
 
 ```bash
 sudo apt update
-```
-
-```bash
 sudo apt upgrade -y
-```
-
-```bash
 sudo apt install git php curl wget unzip bash -y
 ```
 
@@ -110,62 +111,58 @@ curl --version
 wget --version
 ```
 
-### Termux – Basic Setup
+### Termux – Dependencies
 
 ```bash
 pkg update && pkg upgrade -y
-```
-
-```bash
 pkg install git php curl wget unzip -y
-```
-
-```bash
 termux-setup-storage
 ```
 
 ---
 
-## ⚙️ How It Works
+## ⚙️ HOW IT WORKS
 
-The original project demonstrates the security risks associated with:
+The original project demonstrates several web security concepts:
 
-1. Web-based phishing pages.
+1. Web-based phishing page design.
 2. Browser camera permission requests.
 3. Device and browser information exposure.
-4. External tunneling services.
-5. Online privacy and camera security.
+4. External tunneling concepts.
+5. Online privacy and camera security risks.
 
-**Security Learning:** Users should understand how to identify suspicious links, review browser permissions, and prevent unauthorized access to personal information.
+### Security Awareness
 
----
-
-## 🎯 Project Objectives
-
-- Cybersecurity Education
-- Web Security Awareness
-- Browser Permission Analysis
-- Privacy Protection
-- Ethical Security Research
-- Understanding Phishing Threats
+Always verify website URLs and review browser permissions before allowing camera access.
 
 ---
 
-## 📺 Tutorial
+## 🔐 SECURITY & PRIVACY
 
-Original Project Tutorial:
-
-[https://youtu.be/zaBU9I_KGXk](https://youtu.be/zaBU9I_KGXk)
+- Never open suspicious links.
+- Never grant camera permissions to unknown websites.
+- Review browser permission settings.
+- Use isolated testing environments.
+- Obtain explicit authorization before security testing.
+- Never collect another person's private information without consent.
 
 ---
 
-## ⚠️ Disclaimer
+## 📺 ORIGINAL PROJECT TUTORIAL
 
-This project is developed for educational purposes, cybersecurity awareness, and authorized security research only.
+YouTube Tutorial:
 
-The project demonstrates camera-phishing techniques and the security risks associated with browser permissions.
+https://youtu.be/zaBU9I_KGXk
 
-Testing must only be performed in an isolated environment with explicit authorization.
+---
+
+## ⚠️ DISCLAIMER
+
+This project is developed strictly for educational purposes, cybersecurity awareness, and authorized security research.
+
+The project demonstrates camera-phishing techniques and browser permission security risks.
+
+All testing must be performed in an isolated environment using devices and accounts for which explicit authorization has been obtained.
 
 Unauthorized camera access, surveillance, image collection, or personal information gathering is strictly prohibited.
 
@@ -175,10 +172,16 @@ The developer is not responsible for illegal activities or misuse of this projec
 
 ## 🐺 BLACKWOLF
 
-**Learn Smart. Think Secure. Stay Ethical.**
+<h3 align="center">LEARN • EXPLORE • STAY SECURE</h3>
 
-Cybersecurity | Privacy | Technology
+<p align="center">
+  <b>HACK-CAMERA — BLACKWOLF EDITION</b>
+</p>
 
-\<p align="center">   \<b>HACK-CAMERA — BLACKWOLF EDITION\</b> \</p>
+<p align="center">
+  Cybersecurity | Privacy | Technology
+</p>
 
-\<p align="center">   Educational Purpose Only. \</p>
+<p align="center">
+  ⭐ Educational Purpose Only ⭐
+</p>
